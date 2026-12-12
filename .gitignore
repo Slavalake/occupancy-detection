@@ -1,0 +1,9 @@
+.venv/
+__pycache__/
+.ipynb_checkpoints/
+*.pyc
+*.joblib
+*.zip
+jadwal_uho.csv
+dataset/
+hasil_eksperimen/

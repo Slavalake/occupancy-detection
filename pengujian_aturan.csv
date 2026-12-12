@@ -1,0 +1,24 @@
+scenario,passed,actual
+"Kosong, jeda panjang, lampu on",True,periksa_matikan_lampu
+"Kosong, pendingin on",True,periksa_matikan_pendingin
+Jeda singkat,True,verifikasi_jeda_singkat
+Prediksi terisi,True,pertahankan_layanan
+Konflik jadwal,True,verifikasi_konflik_jadwal
+Skor rendah,True,verifikasi_prediksi
+Jadwal tidak diketahui,True,verifikasi_jadwal
+Perangkat tidak diketahui,True,verifikasi_perangkat
+Perangkat nonaktif,True,tidak_ada_perangkat_sasaran
+Batas skor 0.80,True,periksa_matikan_lampu
+Batas jeda 30 menit,True,verifikasi_jeda_singkat
+CF rantai R1-R3-R4-R6,True,True
+Hasil tidak bergantung urutan aturan,True,True
+Inferensi idempoten,True,True
+Tindakan ditunda saat perangkat belum lengkap,True,True
+Skor tidak valid,True,True
+Jeda negatif,True,True
+Status tidak valid,True,True
+Jadwal aktif,True,True
+Jadwal selesai tepat waktu,True,True
+Jadwal belum diverifikasi,True,True
+Ruangan tidak tercatat,True,True
+Semua aturan terpicu,True,True
